@@ -1,0 +1,9 @@
+[
+  { "icon": "smartphone", "title": "Flutter App Development", "description": "End-to-end Flutter apps built with Clean Architecture and BLoC, from prototype to production release." },
+  { "icon": "layers", "title": "Mobile App Development", "description": "Native-feeling Android and iOS apps with performance, accessibility, and polish as first-class concerns." },
+  { "icon": "monitor-smartphone", "title": "Cross-Platform App Development", "description": "One codebase, two stores. Reliable delivery across Android and iOS with a shared design system." },
+  { "icon": "flame", "title": "Firebase Integration", "description": "Auth, Firestore, Storage, Cloud Functions, Analytics, and push notifications — wired in properly." },
+  { "icon": "plug", "title": "API Integration", "description": "REST and GraphQL integration with typed models, resilient error handling, and clean repositories." },
+  { "icon": "upload-cloud", "title": "App Store & Google Play Deployment", "description": "Full release engineering: signing, provisioning, review submissions, and staged rollouts." },
+  { "icon": "compass", "title": "Mobile App Consulting", "description": "Architecture, state management, and delivery advice for founders and teams shipping mobile products." }
+]

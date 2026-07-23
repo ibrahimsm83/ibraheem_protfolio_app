@@ -1,0 +1,7 @@
+[
+  { "step": 1, "title": "Discovery", "description": "Understand the users, the business, and the constraints before writing any code." },
+  { "step": 2, "title": "Architecture & Planning", "description": "Choose the right architecture, state management, and delivery plan for the product's real needs." },
+  { "step": 3, "title": "Build", "description": "Ship in tight iterations against a clear design system and clean, testable code." },
+  { "step": 4, "title": "QA & Testing", "description": "Manual and automated testing across devices, plus real-device validation on Android and iOS." },
+  { "step": 5, "title": "Deploy & Support", "description": "Store submission, staged rollout, monitoring, and ongoing iteration after launch." }
+]

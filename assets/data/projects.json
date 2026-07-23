@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "oraan",
+    "name": "Oraan",
+    "category": "FinTech",
+    "tagline": "Digital committee savings & banking platform",
+    "heroCaseStudy": true,
+    "featured": true,
+    "downloads": "500,000+",
+    "tech": ["Flutter", "BLoC", "Firebase", "Payment Gateway", "KYC", "Dart"],
+    "overview": "Oraan is Pakistan's leading digital committee (ROSCA) and savings platform, bringing traditional community savings into a secure, regulated mobile-first product for hundreds of thousands of users.",
+    "problem": "Traditional committee savings are informal, cash-based, and hard to trust at scale. Users needed a secure, transparent, and regulated way to save digitally with strangers and family alike.",
+    "solution": "A Flutter app that pairs a digital wallet, payment gateway, and KYC verification with community committee rounds, giving users real-time visibility into contributions, payouts, and their financial standing.",
+    "role": "Senior Flutter Developer",
+    "responsibilities": [
+      "Led end-to-end Flutter development of core FinTech flows across Android and iOS",
+      "Built payment gateway integration, digital wallet, and KYC verification screens",
+      "Owned BLoC-based state management and modular feature architecture",
+      "Collaborated with backend and compliance teams to meet FinTech security requirements"
+    ],
+    "architecture": "Clean Architecture with a Presentation → BLoC → Domain → Data layered flow. Feature-first modules isolate committees, wallet, KYC, and payments. Repositories abstract remote (REST + Firebase) and local (secure storage) sources.",
+    "features": [
+      "Digital wallet with top-up, transfer, and balance history",
+      "KYC identity verification with document capture",
+      "Payment gateway integration for contributions and payouts",
+      "Committee (ROSCA) rounds with real-time member and payout tracking",
+      "Secure authentication with device-bound sessions",
+      "Push notifications for contributions, payouts, and reminders"
+    ],
+    "results": ["500,000+ downloads on Google Play", "Live on both Google Play and App Store", "FinTech-grade KYC and payment flows in production"],
+    "playStore": "https://play.google.com/store/apps/details?id=com.oraan.app",
+    "appStore": "https://apps.apple.com/pk/app/oraan/id1548947551",
+    "accent": "#2F6FED"
+  },
+  {
+    "slug": "amarsidy",
+    "name": "Amarsidy",
+    "category": "AI · Travel & Navigation",
+    "tagline": "AI-powered travel recommendations & navigation",
+    "featured": true,
+    "tech": ["Flutter", "BLoC", "AI Recommendations", "Google Maps", "REST APIs"],
+    "overview": "Amarsidy is an AI-powered travel and navigation app that generates dynamic recommendations and content tailored to each user's route, interests, and context.",
+    "problem": "Generic travel apps show the same list of places to everyone. Travelers wanted personalized, context-aware suggestions that adapt as their trip unfolds.",
+    "solution": "A Flutter app driven by AI-generated recommendations and dynamic content, combined with map-based navigation and a clean itinerary experience.",
+    "role": "Senior Flutter Developer",
+    "responsibilities": [
+      "Implemented AI-driven recommendation UI with dynamic, model-generated content",
+      "Integrated map, routing, and location services into an offline-friendly experience",
+      "Built resilient BLoC-based state management for streaming content"
+    ],
+    "architecture": "Clean Architecture with BLoC. AI content is streamed through a dedicated repository that normalizes model responses into typed domain entities for the UI layer.",
+    "features": [
+      "AI-generated travel recommendations",
+      "Dynamic, personalized content per user and route",
+      "Map-based navigation and points of interest",
+      "Itinerary and saved-places management"
+    ],
+    "results": [],
+    "playStore": "https://play.google.com/store/apps/details?id=com.amarsidy.app",
+    "appStore": ""
+  },
+  {
+    "slug": "capable-hearts",
+    "name": "Capable Hearts",
+    "category": "Dating & Matchmaking",
+    "tagline": "Inclusive dating & matchmaking platform",
+    "featured": true,
+    "tech": ["Flutter", "Firebase", "BLoC", "Push Notifications"],
+    "overview": "Capable Hearts is a dating and matchmaking app built to serve a specific community with a warm, safe, and accessible experience.",
+    "problem": "Mainstream dating apps rarely address the needs and safety of niche communities looking for meaningful, respectful matches.",
+    "solution": "A Flutter app with tailored profile flows, matching, chat, and moderation, powered by Firebase Auth, Firestore, and Cloud Functions.",
+    "role": "Flutter Developer",
+    "responsibilities": [
+      "Implemented profile, matching, and real-time chat flows",
+      "Integrated Firebase Auth, Firestore, Storage, and Cloud Functions",
+      "Handled push notifications and moderation tooling"
+    ],
+    "architecture": "Feature-first Flutter modules with BLoC and Firebase as the backend of record.",
+    "features": ["Profile creation and preferences", "Match discovery and requests", "Real-time chat", "Push notifications"],
+    "results": [],
+    "playStore": "https://play.google.com/store/apps/details?id=com.capablehearts.app",
+    "appStore": ""
+  },
+  {
+    "slug": "lavender-marriage",
+    "name": "Lavender Marriage",
+    "category": "Social Networking",
+    "tagline": "Purpose-built social networking app",
+    "featured": true,
+    "tech": ["Flutter", "Firebase", "BLoC", "Cloud Functions"],
+    "overview": "Lavender Marriage is a social networking app tailored to a specific community, focused on discovery, connection, and private communication.",
+    "problem": "Members of the community needed a private, purpose-built space to connect that generic social apps do not provide.",
+    "solution": "A Flutter app with a curated feed, profiles, and messaging, backed by Firebase for auth, data, and notifications.",
+    "role": "Flutter Developer",
+    "responsibilities": [
+      "Built profile, feed, and messaging modules",
+      "Integrated Firebase services end-to-end",
+      "Owned Play Store and App Store release engineering"
+    ],
+    "architecture": "BLoC-based Flutter app with Firebase Auth, Firestore, and Cloud Functions.",
+    "features": ["Curated social feed", "Profile discovery", "Private messaging", "Push notifications"],
+    "results": [],
+    "playStore": "https://play.google.com/store/apps/details?id=com.lavendermarriage.app",
+    "appStore": ""
+  },
+  {
+    "slug": "fastlane-club",
+    "name": "FastLane Club",
+    "category": "Events & Ticketing",
+    "tagline": "Events discovery & ticketing app",
+    "featured": true,
+    "tech": ["Flutter", "REST APIs", "Stripe", "Push Notifications"],
+    "overview": "FastLane Club is an events discovery and ticketing app that helps users browse, book, and manage tickets to nightlife and lifestyle events.",
+    "problem": "Event-goers needed a fast, well-designed way to discover events and purchase tickets in one place.",
+    "solution": "A Flutter app with event listings, ticket purchase, and digital ticket management, integrated with a REST-based backend and payments.",
+    "role": "Flutter Developer",
+    "responsibilities": [
+      "Implemented event listing, detail, and ticket purchase flows",
+      "Integrated payment SDK and digital ticket management",
+      "Handled cross-platform push notifications"
+    ],
+    "architecture": "Provider/BLoC-based Flutter app with REST APIs and Stripe for payments.",
+    "features": ["Event discovery and search", "Ticket purchase", "Digital ticket wallet", "Push notifications"],
+    "results": [],
+    "playStore": "https://play.google.com/store/apps/details?id=com.fastlaneclub.app",
+    "appStore": ""
+  }
+]

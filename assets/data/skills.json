@@ -1,0 +1,7 @@
+[
+  { "group": "Languages & Frameworks", "items": ["Flutter", "Dart", "Swift (basics)", "Kotlin (basics)"] },
+  { "group": "State Management", "items": ["BLoC", "Cubit", "Provider", "GetX", "Riverpod"] },
+  { "group": "Architecture", "items": ["Clean Architecture", "MVVM", "Feature-first Modules", "Repository Pattern"] },
+  { "group": "Backend & Data", "items": ["Firebase (Auth, Firestore, Storage, Functions)", "REST APIs", "GraphQL", "SQLite", "Hive", "Secure Storage"] },
+  { "group": "Tools & Platforms", "items": ["Git", "GitHub", "GitLab", "Bitbucket", "Xcode", "Android Studio", "Google Play Console", "App Store Connect", "Figma", "Postman", "CI/CD"] }
+]

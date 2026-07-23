@@ -1,0 +1,85 @@
+[
+  {
+    "company": "Orbics",
+    "companyDescription": "AI-powered product studio",
+    "title": "Senior Flutter Developer",
+    "startDate": "May 2025",
+    "endDate": "Present",
+    "current": true,
+    "bullets": [
+      "Leading Flutter development on AI-powered mobile products with dynamic, model-driven UI and content",
+      "Architecting scalable state management and modular feature layers using BLoC and Clean Architecture",
+      "Collaborating with design and backend to ship rapid, production-quality iterations"
+    ],
+    "tech": ["Flutter", "Dart", "BLoC", "Clean Architecture", "AI Integration", "REST APIs"]
+  },
+  {
+    "company": "Oraan",
+    "companyDescription": "Pakistan's leading digital committee & savings platform",
+    "title": "Senior Flutter Developer",
+    "startDate": "Jul 2024",
+    "endDate": "Apr 2025",
+    "current": false,
+    "bullets": [
+      "Led end-to-end Flutter development for a FinTech app with 500,000+ downloads",
+      "Built payment gateway, digital wallet, and KYC verification flows with strict security requirements",
+      "Owned BLoC-based architecture and delivered performant screens across Android and iOS"
+    ],
+    "tech": ["Flutter", "BLoC", "Firebase", "Payment Gateway", "KYC", "Dart"]
+  },
+  {
+    "company": "Innovative Solutions",
+    "companyDescription": "International software services company",
+    "title": "Flutter Developer",
+    "startDate": "Nov 2022",
+    "endDate": "Jul 2024",
+    "current": false,
+    "bullets": [
+      "Delivered multiple cross-platform Flutter apps for social, dating, and events clients",
+      "Integrated Firebase Auth, Firestore, Cloud Functions, and push notifications end-to-end",
+      "Shipped apps to both Google Play and the App Store with full release engineering"
+    ],
+    "tech": ["Flutter", "Firebase", "GetX", "Provider", "REST APIs"]
+  },
+  {
+    "company": "Technado",
+    "companyDescription": "Product engineering agency",
+    "title": "Flutter Developer",
+    "startDate": "Dec 2021",
+    "endDate": "Nov 2022",
+    "current": false,
+    "bullets": [
+      "Built cross-platform mobile applications for international product clients",
+      "Implemented MVVM architecture patterns and reusable UI component systems",
+      "Integrated third-party SDKs for maps, payments, and analytics"
+    ],
+    "tech": ["Flutter", "MVVM", "Provider", "Google Maps", "Stripe"]
+  },
+  {
+    "company": "The Vistech",
+    "companyDescription": "Custom mobile & web development studio",
+    "title": "Mobile Developer",
+    "startDate": "May 2020",
+    "endDate": "Dec 2021",
+    "current": false,
+    "bullets": [
+      "Started professional mobile development career building Flutter apps for local and international clients",
+      "Worked across the full mobile stack from UI to REST integrations and store deployments",
+      "Learned production release workflows for both Android and iOS"
+    ],
+    "tech": ["Flutter", "Dart", "REST APIs", "SQLite"]
+  },
+  {
+    "company": "Freelance · Fiverr",
+    "companyDescription": "Independent client work, ongoing since 2021",
+    "title": "Flutter Developer (Freelance)",
+    "startDate": "2021",
+    "endDate": "Ongoing",
+    "current": true,
+    "bullets": [
+      "Ongoing client work delivering Flutter apps, features, and integrations for international customers",
+      "Consulting on architecture, state management, and store deployment for early-stage products"
+    ],
+    "tech": ["Flutter", "Firebase", "BLoC", "REST APIs"]
+  }
+]
